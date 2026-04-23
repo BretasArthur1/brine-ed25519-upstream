@@ -14,9 +14,9 @@ check-cfg = [
 ]
 
 [dependencies]
-# brine-ed25519 = { path = "../brine-ed25519", features = ["static-syscalls"]}
 brine-ed25519 = { git = "https://github.com/zfedoran/brine-ed25519.git", branch = "main" }
 pinocchio = { version = "0.11.1", default-features = false }
+solana-define-syscall = { version = "4.0.1", optional = true, features = ["unstable-static-syscalls"] }
 
 [dev-dependencies]
 mollusk-svm = "0.12.0"
